@@ -39,18 +39,22 @@ This value specifies the space between the object which is controlled and the co
 **RotationSensitivity**  
 This value specifies the sensitivity of rotating the object
 
-    [Header("Sizing")]
-    public float ResizeSensitivity = .5f;
+**ResizeSensitivity**  
+this value specifies the sensitivity of resizing the object
 
-    public Vector3 MinimalSize = new Vector3(.1f, .1f, .1f);
+**MinimalSize**  
+The minimal size allowed during resizing
 
-    public Vector3 MaxiumSize = new Vector3(1f, 1f, 1f);
+**MaxiumSize**  
+the maximum size allowed during resizing
 
-    [Header("Positioning")]
-    public int PositionLayer = 0;
+**PositionLayer**  
+This specified the Unity layer which is used to position the object. This allows you to have an object moves along a layer in your scene during positioning
 
-    public float PositionHitdistance = .25f;
+**PositionHitdistance**  
+The distance between the layer and the object when the layer is hit
 
-    public float PositionDistance = 2.5f;
+**PositionDistance**  
+The distance between the HoloLens and the position of the object in the direction of the gaze during positioning
 
 
