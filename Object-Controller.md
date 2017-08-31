@@ -9,11 +9,15 @@ Positioning the object somewhere else is achieved by tap fingers at the controll
 ## Adding the ObjectController via Editor
 Make sure you have added all files in a folder of your assets in your Unity project. Than drag the ObjectController prefab onto a GameObject in the Hierarchy and make sure it becomes a child of that GameObject. Start configuring the settings and you are ready to go!
 
+![](https://github.com/ameijers/HoloLens-Unity-Utilities/blob/master/WikiImages/ObjectController-Hierarchy.PNG)
+
 ## Adding the ObjectController via code
 Create an instance of the ObjectController as a GameObject. Than set the parent via transform.SetParent() to the GameObject you wish to control. Configure the settings of the component script ObjectController in your GameObject.
 
 ## Settings
 The following settings are present
+
+![](https://github.com/ameijers/HoloLens-Unity-Utilities/blob/master/WikiImages/ObjectController-settings.PNG)
 
 ********ObjectToControl********  
 This is the GameObject whic is controlled by the ObjectController
